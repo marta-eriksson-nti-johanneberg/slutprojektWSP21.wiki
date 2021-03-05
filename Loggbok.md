@@ -9,3 +9,9 @@ Idag skapade jag lite basic struktur i min slutprojekts mapp, men detta kommer j
 
 2021-02-12:
 Idag har jag kämpat med att få upp alla filer och få en fin mappstruktur i allmänt, som även följer MVC. Jag skapade bland annat controller-filerna app- och model.rb, samt slim-filerna layout-, login-, och register.slim. Skrev lite grundlig kod i app-filen men kommer fortsätta bygga upp sidan ytterligare nästa lektion. 
+
+2021-02-19: 
+Idag satt jag mest och bråkade med gems och ruby i stort sett hela lektionen. Lyckades till sist lösa problemet som höll mig från att host:a min sida, så jag satte då igång med att slänga in lite exempel-katter i min databas och försöka pussla ihop alla routes så att min databas så smått kunde kopplas ihop med min sida. Kommer fortsätta med detta nästa vecka så får vi se hur långt jag hinner :)
+
+2021-03-05:
+Idag har det jobbats lite med min hemsidas framsida. Jag har lyckats koppla ihop databasen med index-sidan lite smått och ska fortsätta fixa så att all info finns på förstasidan, så att jag senare i projektet bara behöver fixa i ordning allt med css! Nästa vecka är tanken att jag fixar klart förstasidan och börjar kolla på hur jag ska lösa de olika användarna och dess rättigheter, eftersom planen är att jag ska ha tre olika användarklasser; guest, user och admin.
