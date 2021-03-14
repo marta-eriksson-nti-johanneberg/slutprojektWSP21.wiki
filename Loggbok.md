@@ -15,3 +15,6 @@ Idag satt jag mest och bråkade med gems och ruby i stort sett hela lektionen. L
 
 2021-03-05:
 Idag har det jobbats lite med min hemsidas framsida. Jag har lyckats koppla ihop databasen med index-sidan lite smått och ska fortsätta fixa så att all info finns på förstasidan, så att jag senare i projektet bara behöver fixa i ordning allt med css! Nästa vecka är tanken att jag fixar klart förstasidan och börjar kolla på hur jag ska lösa de olika användarna och dess rättigheter, eftersom planen är att jag ska ha tre olika användarklasser; guest, user och admin.
+
+2021-03-12:
+Idag har framsidan strukturerats upp ännu lite mer. Fixade så att varje katt på framsidan nu har en tillhörande bild som ligger i img i public-mappen. Fixade även så att användare kan välja att registrera sig genom en knapp under login sidan som redirectar dem till registreringssidan. Passade då även på att registrera både en admin och en vanlig användare, för att kunna fortsätta programmera in like-funktionen
