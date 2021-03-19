@@ -20,4 +20,7 @@ Idag har det jobbats lite med min hemsidas framsida. Jag har lyckats koppla ihop
 Idag har framsidan strukturerats upp ännu lite mer. Fixade så att varje katt på framsidan nu har en tillhörande bild som ligger i img i public-mappen. Fixade även så att användare kan välja att registrera sig genom en knapp under login sidan som redirectar dem till registreringssidan. Passade då även på att registrera både en admin och en vanlig användare, för att kunna fortsätta programmera in like-funktionen.
 
 Utanför lektion V. 10:
-Programmerade in funktionalitet som låter användaren gilla olika katter med hjälp av ett post-formulär s
+Programmerade in funktionalitet som låter användaren gilla olika katter med hjälp av ett post-formulär! Lite störigt att sidan måste ladda om för att hämta och uppdatera data från databasen, men det får gå :)
+
+2021-03-19:
+Fokuserade på att få fram en välfungerade sida där användarens alla gillade katter är samlade. Fixade även så att login länken i headern byts ut mot en länk till användarens profil när den är inloggad!
