@@ -23,4 +23,4 @@ Utanför lektion V. 10:
 Programmerade in funktionalitet som låter användaren gilla olika katter med hjälp av ett post-formulär! Lite störigt att sidan måste ladda om för att hämta och uppdatera data från databasen, men det får gå :)
 
 2021-03-19:
-Fokuserade på att få fram en välfungerade sida där användarens alla gillade katter är samlade. Fixade även så att login länken i headern byts ut mot en länk till användarens profil när den är inloggad!
+Fokuserade på att få fram en välfungerade sida där användarens alla gillade katter är samlade. Om användaren nu skulle ta bort like:n på en av katterna försvinner de från favoriter-sidan direkt. Fixade även så att login länken i headern byts ut mot en länk till användarens profil när den är inloggad. Framöver ska jag arbeta fram användarens profil-sida och vidare till admin sidan!
