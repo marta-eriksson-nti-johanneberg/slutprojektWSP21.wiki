@@ -24,3 +24,6 @@ Programmerade in funktionalitet som låter användaren gilla olika katter med hj
 
 2021-03-19:
 Fokuserade på att få fram en välfungerade sida där användarens alla gillade katter är samlade. Om användaren nu skulle ta bort like:n på en av katterna försvinner de från favoriter-sidan direkt. Fixade även så att login länken i headern byts ut mot en länk till användarens profil när den är inloggad. Framöver ska jag arbeta fram användarens profil-sida och vidare till admin sidan!
+
+2021-03-26:
+Fixade så att like-ikonerna visas på framsidan även fast man inte är inloggad. Skulle man klicka på någon ikon om man inte är inloggad blir man nu även redirectad till en "Du är tyvärr inte inloggad" sida, där man kan välja att antingen logga in eller registrera sig. Fixade även så att man redirectas tillbaka till tidigare sida istället för en viss route efter att ha likeat eller unlikeat en katt.
