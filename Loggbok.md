@@ -33,4 +33,4 @@ Fixade "profil" sidorna för vanliga användare. Profilsidorna går inte att nå
 OBS! Inte testat om delete funktionen fungerar, vill inte ta bort katterna ;(
 
 Utanför lektionstid V.15:
-Admin sidans layout krånglar :( Av någon anledning vill den inte hämta några bilder... Satte istället igång med att försöka fixa en sida för användare och admin att ändra sina uppgifter i.
+Fixade ett logga-ut formulär som bara ändrar användar id:t i sessions och redirectar tillbaka till framsidan. Admin sidans layout krånglar :( Av någon anledning vill den inte hämta några bilder... Satte istället igång med att försöka fixa en sida för användare och admin att ändra sina uppgifter i. 
