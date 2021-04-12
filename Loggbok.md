@@ -28,4 +28,5 @@ Fokuserade på att få fram en välfungerade sida där användarens alla gillade
 2021-03-26: (borta del av lektionen pga elevråd)
 Fixade så att like-ikonerna visas på framsidan även fast man inte är inloggad. Skulle man klicka på någon ikon om man inte är inloggad blir man nu även redirectad till en "Du är tyvärr inte inloggad" sida, där man kan välja att antingen logga in eller registrera sig. Fixade även så att man redirectas tillbaka till tidigare sida istället för en viss route efter att ha likeat eller unlikeat en katt.
 
-Utanför lektionstid V. 12:
+Utanför lektionstid V. 14:
+Fixade "profil" sidorna för både admin och vanliga användare. Profilsidorna går inte att nås i headern om man inte redan är inloggad. Skulle admin vara inloggad redirectas den till en egen profilsida som istället för att endast visa dess likeade katter visar alla sidans kattannonser. Ändrade även så att adminanvändaren inte kan likea katter,istället byttes like knappen ut mot en "ta bort annons"-knapp.
