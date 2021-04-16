@@ -36,6 +36,7 @@ Utanför lektionstid V.15:
 Fixade ett logga-ut formulär som bara ändrar användar id:t i sessions och redirectar tillbaka till framsidan. Admin sidans layout krånglar :( Av någon anledning vill den inte hämta några bilder... Satte istället igång med att försöka fixa en sida för användare och admin att ändra sina uppgifter i. 
 
 2021-04-16:
-Fixade problemet med admin-sidans layout! Problemet låg i routen, men det var lättfixat genom att ändra bilderna och stylesheetets routes och lägga till ../ i början av dem. Började arbeta på de individuella sidorna för katterna. Hade lite problem med hur jag skulle hantera att ha katternas id:n i routen men det löste sig! 
+Fixade problemet med admin-sidans layout! Problemet låg i routen, men det var lättfixat genom att ändra bilderna och stylesheetets routes och lägga till ../ i början av dem. Började arbeta på de individuella sidorna för katterna. Hade lite problem med hur jag skulle hantera att ha katternas id:n i routen men det löste sig med hjälp av Daniel! (Tror jag)
 
 Utanför lektionstid V.15/16:
+Fixade så att användaren har sina sparade katter som snabbåtkomst under sin profilsida. Fixade get och post routes till newcat, där admin kan skapa nya kattannonser, dock ingen slim fil till detta ännu. Får ett konstigt error när jag försöker öppna katt-sidorna, länken blir rätt men eventuellt är det fel på hur jag hämtar kattens id från routen? hjälp.
