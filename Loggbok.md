@@ -34,3 +34,8 @@ OBS! Inte testat om delete funktionen fungerar, vill inte ta bort katterna ;(
 
 Utanför lektionstid V.15:
 Fixade ett logga-ut formulär som bara ändrar användar id:t i sessions och redirectar tillbaka till framsidan. Admin sidans layout krånglar :( Av någon anledning vill den inte hämta några bilder... Satte istället igång med att försöka fixa en sida för användare och admin att ändra sina uppgifter i. 
+
+2021-04-16:
+Fixade problemet med admin-sidans layout! Problemet låg i routen, men det var lättfixat genom att ändra bilderna och stylesheetets routes och lägga till ../ i början av dem. Började arbeta på de individuella sidorna för katterna. Hade lite problem med hur jag skulle hantera att ha katternas id:n i routen men det löste sig! 
+
+Utanför lektionstid V.15/16:
