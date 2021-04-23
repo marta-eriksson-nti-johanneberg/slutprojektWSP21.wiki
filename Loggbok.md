@@ -43,3 +43,6 @@ Fixade så att användaren har sina sparade katter som snabbåtkomst under sin p
 
 2021-04-23:
 Fixade problemet med katt-sidorna! Lade även in like knapp på dessa sidor, eventuellt kan jag fortsätta senare med att ge alla katter "biografier" samt att visa deras ålder osv, nu fokuserar jag på att göra klart "ändra uppgifter" formuläret till användare och admin, samt "new cat" formuläret för adminen. Måste dessutom testa "delete cat" funktionen sen också. Eventuellt lägga till en "Edit cat" funktion också...
+
+Utanför lektionstid V.16:
+Nu kan man se kattens information på cat-profile sidorna :) 
