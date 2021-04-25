@@ -5,10 +5,10 @@ Hej här loggar jag mitt arbete efter varje lektion
 Fyllde i projektbeskrivningen samt gjorde skisser för min hemsida och dess undersidor. Lade in allt i projektplansfilen och skapade även ett ER diagram för min databas. 
 
 2021-02-05:
-Idag skapade jag lite basic struktur i min slutprojekts mapp, men detta kommer jag fortsätta arbeta med nästa vecka. Jag skapade även databasen till min hemsida. Kom under lektionens gång även på förbättringar på vissa tabellers kardinalitet som skiljde sig mot det gamla ER diagrammet, så skapade även ett nytt ER diagram med nya entiteter som stämmer överens med den nuvarande databasstrukturen.
+Idag skapade jag lite basic struktur i min slutprojekts mapp, men detta kommer jag fortsätta arbeta med nästa vecka. Skapade views mappen för alla vyer och försökte hålla mig till Jag skapade även databasen till min hemsida. Kom under lektionens gång även på förbättringar på vissa tabellers kardinalitet som skiljde sig mot det gamla ER diagrammet, så skapade även ett nytt ER diagram med nya entiteter som stämmer överens med den nuvarande databasstrukturen.
 
 2021-02-12:
-Idag har jag kämpat med att få upp alla filer och få en fin mappstruktur i allmänt, som även följer MVC. Jag skapade bland annat controller-filerna app- och model.rb, samt slim-filerna layout-, login-, och register.slim. Skrev lite grundlig kod i app-filen men kommer fortsätta bygga upp sidan ytterligare nästa lektion. 
+Idag har jag kämpat med templateing, och att få upp alla filer och få en fin mappstruktur i allmänt, som även följer MVC. Jag skapade bland annat controller-filerna app- och model.rb, samt slim-filerna layout-, login-, och register.slim. Skapade public-mappen för alla grejer som clienten ska hämta. Skrev lite grundlig kod i app-filen men kommer fortsätta bygga upp sidan ytterligare nästa lektion. 
 
 2021-02-19: 
 Idag satt jag mest och bråkade med gems och ruby i stort sett hela lektionen. Lyckades till sist lösa problemet som höll mig från att host:a min sida, så jag satte då igång med att slänga in lite exempel-katter i min databas och försöka pussla ihop alla routes så att min databas så smått kunde kopplas ihop med min sida. Kommer fortsätta med detta nästa vecka så får vi se hur långt jag hinner :)
@@ -57,7 +57,7 @@ Spelade in och lämnade in på classroom
 Eventuella _uppdateringar_ som ska ses över under komplettering:
 - Router (REST)
 - Säkerhet vid inloggning 
-- Säkerhet i formulär (SQL-injections
+- VALIDATION!! (SQL-injections osv)
 - Har hoppat fram och tillbaka mellan engelska och svenska på hela sidan och i koden men det kanske får gå hehe
 
 Eventuella _modifikationer_ som kan ses över under komplettering:
