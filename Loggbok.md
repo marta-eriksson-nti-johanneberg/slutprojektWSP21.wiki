@@ -50,4 +50,19 @@ Nu kan man se kattens information på cat-profile sidorna :) Fixade så att anv�
 
 Nu syns även katternas ras under deras egna katt-sidor. Fixade så att all kattens information ( alla entries i cats, user_cat_relationship & cat_breed_relationship) tas bort ur databasen när admin tar bort katten, alltså vid borttagning av relaterade resurser tas nu även kopplade resurser bort. Får problem när jag ska lägga till en ny katt :( Det skapas ingen cat-breed relation.. SIKE jag fixade det :) Skrev även över alla databasanrop till model.rb.
 
-Dokumenterade kod med YARDOC standard
+Dokumenterade slutligen kod med YARDOC standard
+
+Spelade in och lämnade in på classroom
+
+Eventuella _uppdateringar_ som ska ses över under komplettering:
+- Router (REST)
+- Säkerhet vid inloggning 
+- Säkerhet i formulär (SQL-injections
+- Har hoppat fram och tillbaka mellan engelska och svenska på hela sidan och i koden men det kanske får gå hehe
+
+Eventuella _modifikationer_ som kan ses över under komplettering:
+- CSS
+- Bilduppladdning (kattannonser, profilbilder)
+- "Kontakta oss" knapp (användare som vill skriva till admin angående en katt)
+- Sök-funktion (förstasidan, bland favoriter, på adminsidan bland existerande annonser)
+- Filtrerings-funktion
