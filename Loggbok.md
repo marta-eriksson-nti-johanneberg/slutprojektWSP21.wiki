@@ -66,3 +66,14 @@ Eventuella _modifikationer_ som kan ses över under komplettering:
 - "Kontakta oss" knapp (användare som vill skriva till admin angående en katt)
 - Sök-funktion (förstasidan, bland favoriter, på adminsidan bland existerande annonser)
 - Filtrerings-funktion
+
+
+-----
+
+KOMPLETTERINGSLOGG:
+
+2021-05-07:
+Satt hela lektionen och försökte lösa fungerande before-block till alla sidor. Stötte på fel då den konstant ville omdirigera till /error-sidan
+
+Utanför lektionstid V. 20-21
+Fixade problemen jag hade med before-blocken och tog bort den tidigare felhantering som jag haft för att städa upp och få mer DRY kod.
