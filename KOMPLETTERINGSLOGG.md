@@ -16,3 +16,4 @@ Har även döpt om filer och routes etc för att arkitekturen ska vara i enlighe
 
 Fixade även en get_db funktion i model för databasuppkoppling så nu har jag ÄNNU mer DRY-kod. B)
 
+Har nu även implementerat validering i registreringen! Använde mig av regex för att validera både username och password innan man registrerar sig, och sidan visar ett felmeddelande om det inte går igenom.
