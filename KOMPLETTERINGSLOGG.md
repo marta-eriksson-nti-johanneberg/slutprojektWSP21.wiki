@@ -19,3 +19,5 @@ Fixade även en get_db funktion i model för databasuppkoppling så nu har jag �
 Har nu även implementerat validering i registreringen! Använde mig av regex för att validera både username och password innan man registrerar sig, och sidan visar ett felmeddelande om det inte går igenom.
 
 jag är bäst och fixa cooldown B)
+
+Till sist kommenterade jag min ypperliga arkitektur och slängde in den i projektplanen.
